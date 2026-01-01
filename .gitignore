@@ -1,0 +1,86 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# MCP / Agent Runtime
+# =========================
+# MCP server temp files
+mcp/*.log
+mcp/*.pid
+
+# Runtime artifacts
+*.out
+*.err
+*.log
+
+# Local repo clones (sample projects)
+eshoponweb/
+eShop/
+sample-repos/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs
+# =========================
+# VS Code
+.vscode/
+.history/
+
+# Kiro IDE
+.kiro/
+
+# IntelliJ / PyCharm
+.idea/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.local
+
+# =========================
+# Generated Outputs
+# =========================
+# Generated requirements docs
+output/
+generated/
+reports/
+
+# =========================
+# Coverage / Debug
+# =========================
+.coverage
+htmlcov/
+coverage.xml
+
+# =========================
+# Temporary / Scratch
+# =========================
+tmp/
+temp/
+scratch/
